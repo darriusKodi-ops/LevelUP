@@ -1,0 +1,2 @@
+const API='https://api.anthropic.com/v1/messages'; const MODEL='claude-sonnet-4-5';
+export async function sendClaudeMessage(messages:{role:'user'|'assistant';content:string}[]){const key=process.env.EXPO_PUBLIC_ANTHROPIC_API_KEY; if(!key) throw new Error('Missing EXPO_PUBLIC_ANTHROPIC_API_KEY'); const res=await fetch(API,{method:'POST',headers:{'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01'},body:JSON.stringify({model:MODEL,max_tokens:800,messages,stream:false})}); return res.json();}

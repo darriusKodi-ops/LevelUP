@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "LevelUp",
+    "slug": "levelup",
+    "scheme": "levelup",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router", "expo-notifications"],
+    "experiments": {"typedRoutes": true}
+  }
+}
